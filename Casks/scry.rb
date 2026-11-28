@@ -1,10 +1,10 @@
 cask "scry" do
-  version "0.2.0"
-  sha256 "e67f19ca437ebd4ee95fd2fb2220a3a5c05c931ad1ee52fda1d1065835ecf4ae"
+  version "0.3.0"
+  sha256 "c20962630f944119ec2d3b00d6fd400ef3e9a0b8f989fe37084dd504bea7ede2"
 
   url "https://github.com/hnic0las/scry/releases/download/#{version}/Scry-#{version}.zip"
   name "Scry"
-  desc "Merge tool for git conflicts, with the git scry command"
+  desc "Merge and diff tool for git, with the git scry command"
   homepage "https://github.com/hnic0las/scry"
 
   livecheck do
